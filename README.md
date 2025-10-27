@@ -1,1 +1,1 @@
-Data Cleaning using SQL to understand the data laid off from 2022 till 2025
+Data Cleaning and Exploratory data analysis using SQL to understand the companies laid off data 
